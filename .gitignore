@@ -1,0 +1,7 @@
+.vercel/
+.DS_Store
+._*
+assets/study.svg
+
+assets/studio/tools/node_modules/
+assets/studio/model/scene.gz

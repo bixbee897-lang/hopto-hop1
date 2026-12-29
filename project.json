@@ -1,0 +1,33 @@
+{
+  "name":"HopTo Hop-1",
+  "version":16,
+  "mode":"preview",
+  "scenes":["hero","overview","explore","reserve","faq"],
+  "offer":{"kit":499,"discount":80,"deposit":20,"launch":"February 2027"},
+  "features":[
+    ["hop","Hop","Bounce across rocks and uneven ground.","An elastic leg stores energy on landing and releases it into the next hop. Steer between bounces to find your line.","Up to 2 m high"],
+    ["fly","Fly","Switch from a hop to flight in one press.","Press Fly/Hop to fly over a gap. Press it again to resume hopping.","Up to 10 min of flight with the 1200 mAh battery"],
+    ["flip","Flip & Invert","Flip in midair or land upside down.","Press Flip during a hop or in flight for a full rotation. Hop-1 can also turn over for an inverted landing.","3D animation"],
+    ["recovery","Self-Recovery","Get Hop-1 upright with the remote.","If Hop-1 tips over, press and hold Start/Land/Recover. It lifts off upside down, flips upright and starts hopping again.","3D animation"],
+    ["payload","Payload","Capture each hop with your own camera.","Use the threaded mount to attach a compatible action camera or 360° camera. Camera not included.","Up to 500 g payload"],
+    ["customize","Customize","Give your Hop-1 a new look.","Dress up Hop-1 as a character of your own. Keep the rotors clear and stay within the payload limit.","Carbon fiber and polycarbonate frame"]
+  ],
+  "specs":[
+    ["Motion","Elastic telescopic leg and four ducted rotors"],
+    ["Dimensions","182 × 182 × 377 mm (L × W × H)"],
+    ["Weight","250 g with the 600 mAh battery or 300 g with the 1200 mAh battery"],
+    ["Maximum hop height","2 m"],
+    ["Maximum speed","5 m/s"],
+    ["Runtime","Up to 60 min of hopping or 10 min of flight with the 1200 mAh battery"],
+    ["Batteries","600 mAh and 1200 mAh, removable and rechargeable via USB-C"],
+    ["Maximum payload","500 g"],
+    ["Camera","Mounting thread for an external camera. No built-in camera."],
+    ["Controls","Remote with a separate power switch and four buttons, including emergency stop"],
+    ["Status indicator","Color-coded light ring on top of Hop-1"],
+    ["Propellers","2.5 inches"],
+    ["Materials","Carbon fiber and polycarbonate"],
+    ["Color","Silver and black"],
+    ["Intended use","Outdoors, ages 14+"],
+    ["In the box","Hop-1, one 600 mAh battery, one 1200 mAh battery, remote, four spare propeller guards, four spare propellers, USB-C cable, rubber bands and a small screwdriver"]
+  ]
+}
