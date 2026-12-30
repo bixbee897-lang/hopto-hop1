@@ -224,8 +224,12 @@ dialog .cta{margin-top:20px;width:100%}
  video.shot{object-position:center;height:100%;top:0;mask-image:none}
  .lead{display:contents}
  .heading,.buy{position:absolute;inset:auto var(--g);text-align:center}
- .heading{top:calc(max(76px,10.8%) + env(safe-area-inset-top))}
- .launch{justify-content:center;font-size:clamp(17px,5vw,24px);margin-bottom:8px}
+ /* Let the headline set the width of the launch row, even on short phones. */
+ .heading{top:calc(max(76px,10.8%) + env(safe-area-inset-top));display:grid;grid-template-columns:1fr max-content 1fr}
+ .heading h1,.launch{grid-column:2}
+ .heading p{grid-column:1/-1}
+ .launch{contain:inline-size;white-space:nowrap;font-size:max(16px,calc(var(--display)*.355));margin-bottom:8px}
+ .launch img{flex:1 1 0;min-width:0;width:0}
  .heading p{font-size:clamp(1rem,4.6vw,1.625rem);margin-top:9px}
  .buy{bottom:calc(max(21px,3.5%) + env(safe-area-inset-bottom))}
  .offers{margin:0 auto clamp(18px,3svh,32px);width:min(100%,460px);display:grid;grid-template-columns:1fr .95fr 1.18fr}
@@ -313,7 +317,7 @@ dialog .cta{margin-top:20px;width:100%}
  .offers dd{font-size:clamp(24px,4.15svh,35px)}
 }
 @media(max-width:760px) and (max-height:635px){
- .heading{top:64px}
+ .heading{top:64px;--display:43px}
  .footage:after{background:linear-gradient(180deg,#071015ce,#071015ab 27%,transparent 39%,transparent 59%,#070b0ede 76%,#070b0efa)}
  #explore{padding-top:36px}
  .sectionHead{margin-bottom:18px}
@@ -323,7 +327,6 @@ dialog .cta{margin-top:20px;width:100%}
  .filmText p,.filmText small{margin-top:8px}
  .heading p{font-size:var(--label)}
  .launch{margin-bottom:6px}
- h1{font-size:43px}
  .buy{bottom:10px}
  .offers{margin-bottom:12px}
  .offers dd{font-size:23px}
@@ -346,7 +349,7 @@ dialog .cta{margin-top:20px;width:100%}
  #hero{min-height:380px}
  .launch,.track{display:none}
  .heading,.buy{left:50%;right:4%;text-align:left}
- .heading{top:23%}
+ .heading{top:23%;display:block}
  h1{font-size:7vw}
  .heading p{font-size:max(1rem,2.6vw)}
  .offers{display:grid;margin:0 0 14px;grid-template-columns:1.1fr 1fr 1fr}
