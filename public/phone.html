@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hop-1 V17 · 手机预览</title>
+<link rel="icon" href="./v17/favicon.png">
+<style>
+*{box-sizing:border-box}body{display:grid;place-items:center;margin:0;background:#272624;min-height:100svh;color:white;font:14px system-ui}
+main{width:min(390px,100%);display:grid;gap:14px;margin:auto}
+header{display:flex;justify-content:space-between;align-items:center;color:#ddd}
+a{color:#ffac78;text-decoration:none}
+iframe{display:block;width:100%;height:min(844px,100svh - 83px);border:0;border-radius:20px;background:#181311;box-shadow:0 18px 55px #0006}
+@media(max-width:500px){header{display:none}main{width:100%}iframe{border-radius:0;height:100svh}}
+</style>
+</head><body>
+<main>
+<header><span>Hop-1　V17 · 手机预览</span><a href="./index.html">全宽预览 ↗</a></header>
+<iframe title="Hop-1 mobile preview"></iframe>
+<script>
+  function preview() {
+    const src = './index.html' + location.hash;
+    document.querySelector('iframe').src = src;
+    document.querySelector('header a').href = src;
+  }
+  addEventListener('hashchange', preview);
+  preview();
+</script>
+</main>
+</body></html>
