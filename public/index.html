@@ -5,25 +5,38 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#191310">
-<title>Meet Hop-1 | HopTo — Founder Preview</title>
+<title>Meet Hop-1 | HopTo — Founder Reservations</title>
 <meta name="description" content="Meet Hop-1, the hopping robot that flies. Explore six features and see how the fully refundable $20 deposit works.">
-<link rel="icon" href="./media/symbol.png">
-<link rel="preload" as="image" href="./ground/mars.webp" fetchpriority="high">
+<link rel="icon" type="image/png" href="./v17/favicon.png">
+<link rel="preload" as="image" href="./ground/ares-phone.webp" media="(max-width:760px) and (max-aspect-ratio:4/5)" fetchpriority="high">
+<link rel="preload" as="image" href="./ground/ares.webp" media="not all and (max-width:760px) and (max-aspect-ratio:4/5)" fetchpriority="high">
 <link rel="preload" as="font" type="font/woff2" href="./fonts/InterTight-600-normal.woff2" crossorigin>
-<link rel="stylesheet" href="./theme.css"><script src="./element.js" defer></script>
+<link rel="stylesheet" href="./theme.css?v=17.5"><script src="./element.js?v=17.5" defer></script>
 </head>
 <body>
 <main>
 <section id="hero" aria-label="Meet Hop-1">
   <div class="cinema" aria-hidden="true">
-    <img class="shot concept current" src="./ground/mars.webp" fetchpriority="high" alt="">
+    <div class="shot concept current">
+      <picture>
+        <source media="(max-width:760px) and (max-aspect-ratio:4/5)" srcset="./ground/ares-phone.webp">
+        <img class="landscape" src="./ground/ares.webp" fetchpriority="high" alt="">
+      </picture>
+      <div class="lander">
+        <canvas width="1080" height="440"></canvas>
+        <picture>
+          <source media="(max-width:760px)" srcset="./ground/hop-mars-phone.webp">
+          <img src="./ground/hop-mars.webp" width="1728" height="2304" fetchpriority="high" alt="">
+        </picture>
+      </div>
+    </div>
     <div class="footage">
       <video class="shot" muted playsinline preload="none" data-file="./v15/ascent.mp4" data-still="./v15/ascent.webp" data-mobile-file="./v16/ascent-mobile.mp4" data-mobile-still="./v16/ascent-mobile.webp"></video><video class="shot" muted playsinline preload="none" data-file="./v15/skyline.mp4" data-still="./v15/skyline.webp" data-mobile-file="./v16/skyline-mobile.mp4" data-mobile-still="./v16/skyline-mobile.webp"></video>
     </div>
   </div>
   <header>
-    <a class="brand" href="#hero" aria-label="HopTo home"><img src="./media/symbol.png" width="36" height="35" alt="">HopTo</a>
-    <button class="topCta" data-reserve>Reserve now <svg class="icon ne" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></button>
+    <a class="brand" href="#hero" aria-label="HopTo home"><img src="./v17/hopto.png" width="1387" height="340" alt="HopTo"></a>
+    <a class="topCta" href="https://hopto-deposit.netlify.app/" target="_top">Reserve now <svg class="icon ne" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
   </header>
   <div class="lead">
     <div class="heading">
@@ -39,86 +52,89 @@
       </div>
       <dl class="offers">
   <div><dt>Founder price<small>Standard Kit</small></dt><dd>$499</dd></div>
-  <div><dt>Any bundle</dt><dd>$80 off</dd></div>
+  <div><dt>Any kit</dt><dd>$80 off</dd></div>
   <div><dt>Refundable deposit</dt><dd>$20</dd></div>
 </dl>
-      <div class="actions"><button class="cta" data-reserve>Reserve for $20 <svg class="icon ne" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></button></div>
+      <div class="actions"><a class="cta" href="https://hopto-deposit.netlify.app/" target="_top">Reserve for $20 <svg class="icon ne" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
     </div>
   </div>
 </section>
-<section id="overview">
- <div class="assemblyTrack" data-renderer="./v16/assembly.js">
- <div class="assemblyPanel wrap">
-  <div class="productTrack">
-  <div class="product">
-    <div class="diagram" role="img" aria-label="Hop-1 with a removable battery, four rotors and a telescopic leg">
-      <div class="model"><span class="key rotor">Rotor assembly</span><span class="key leg">Telescopic leg</span></div>
-      <img loading="lazy" src="./media/hop-1.webp" alt="Hop-1 with four rotors and a telescopic leg">
-      <img loading="lazy" src="./media/inside.webp" alt="Separated view of the leg, battery and body" aria-hidden="true">
+<section id="overview" aria-labelledby="overviewTitle">
+  <div class="wrap">
+    <div class="diagram">
+      <img loading="lazy" decoding="async" src="./v17/overview.webp" width="1536" height="2048" alt="Hop-1 with a silver body, four guarded rotors and a telescopic leg">
     </div>
-    <div class="modelControls"><button id="parts" aria-pressed="false"><svg class="icon cube" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2.5 7v10l9.5 5 9.5-5V7zM2.5 7l9.5 5 9.5-5M12 12v10"/></svg> <span>Exploded view</span></button>
+    <div class="story">
+      <div class="kicker">What is <span>Hop-1?</span></div>
+      <h2 id="overviewTitle">A New Way for <br>Robots to Move<span>.</span></h2>
+      <p>Hop-1 is an all-terrain hopping robot that switches seamlessly between hopping and flying. It recovers up to 90% of the energy from each landing to keep hopping efficiently. Mount up to 500&nbsp;g of gear in hopping mode and experiment with your own DIY setups.</p>
+      <p class="research">Built on Hopcopter research published in <em>Science Robotics</em> in 2024.</p>
+      <dl class="stats">
+        <div><dt>Energy recovery</dt><dd>90<small>%</small></dd></div>
+        <div><dt>Hop height</dt><dd>2<small>m</small></dd></div>
+        <div><dt>Hopping time</dt><dd>60<small>min</small></dd></div>
+        <div><dt>Payload</dt><dd>500<small>g</small></dd></div>
+      </dl>
+      <p class="caption">Maximum values shown. Hopping time is based on the 1200&nbsp;mAh battery. Payload applies to hopping mode only.</p>
     </div>
   </div>
-  </div>
-  <div class="story">
-    <div class="kicker">What is <span>Hop-1?</span></div>
-    <h2>One leg. <br>Four rotors<span>.</span></h2>
-    <p>Hop-1’s telescopic leg recovers energy on landing to keep it hopping. Steer over uneven ground with the remote or press a button to fly.</p>
-    <p class="research">Built on Hopcopter research published in <em>Science Robotics</em> in 2024.</p>
-    <dl class="stats">
-    <div><dt>Energy recovery</dt><dd>90<small>%</small></dd></div>
-    <div><dt>Hop height</dt><dd>2<small>m</small></dd></div>
-    <div><dt>Hopping time</dt><dd>60<small>min</small></dd></div>
-    </dl>
-    <p class="caption">Maximum values shown. Hopping time is based on the 1200&nbsp;mAh battery.</p>
-  </div>
- </div>
- </div>
 </section>
 <section id="explore">
  <div class="wrap">
   <div class="sectionHead"><h2>Explore Hop-1<span>.</span></h2><p>Six ways to play.</p></div>
   <div class="gallery">
-    <article data-info="An elastic leg stores energy on landing and releases it into the next hop. Steer between bounces to find your line." data-detail="Up to 2 m high" class="tile chosen">
-      <video playsinline muted loop preload="none" data-still="./v15/hop.webp" data-file="./v15/hop.mp4" aria-hidden="true"></video>
+    <article data-feature="hop" data-info="An elastic leg stores energy on landing and releases it into the next hop. Steer between bounces to find your line." data-detail="Up to 2 m high" class="tile chosen">
       <button class="enlarge" aria-label="Watch Hop">
-        <span class="type">01</span>
-        <span class="circle"><svg class="icon expand" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-6 6M10 20H4v-6m0 6 6-6"/></svg></span>
+        <span class="tileMedia">
+          <video playsinline muted loop preload="none" data-still="./v15/hop.webp" data-file="./v15/hop.mp4" aria-hidden="true"></video>
+          <span class="type">01</span>
+          <span class="circle"><svg class="icon expand" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-6 6M10 20H4v-6m0 6 6-6"/></svg></span>
+        </span>
         <span class="tileText"><strong>Hop</strong>Bounce across rocks and uneven ground.</span>
       </button>
-     </article><article data-info="Press Fly/Hop to fly over a gap. Press it again to resume hopping." data-detail="Up to 10 min of flight with the 1200 mAh battery" class="tile">
-      <video playsinline muted loop preload="none" data-still="./v15/fly.webp" data-file="./v15/fly.mp4" aria-hidden="true"></video>
+     </article><article data-feature="fly" data-info="Press Fly/Hop to fly over a gap. Press it again to resume hopping." data-detail="Up to 10 min of flight with the 1200 mAh battery" class="tile">
       <button class="enlarge" aria-label="Watch Fly">
-        <span class="type">02</span>
-        <span class="circle"><svg class="icon expand" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-6 6M10 20H4v-6m0 6 6-6"/></svg></span>
+        <span class="tileMedia">
+          <video playsinline muted loop preload="none" data-still="./v15/fly.webp" data-file="./v15/fly.mp4" aria-hidden="true"></video>
+          <span class="type">02</span>
+          <span class="circle"><svg class="icon expand" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-6 6M10 20H4v-6m0 6 6-6"/></svg></span>
+        </span>
         <span class="tileText"><strong>Fly</strong>Switch from a hop to flight in one press.</span>
       </button>
-     </article><article data-info="Press Flip during a hop or in flight for a full rotation. Hop-1 can also turn over for an inverted landing." data-detail="3D animation" class="tile">
-      <video playsinline muted loop preload="none" data-still="./v15/flip.webp" data-file="./v15/flip.mp4" aria-hidden="true"></video>
+     </article><article data-feature="flip" data-info="Press Flip during a hop or in flight for a full rotation. Hop-1 can also take off, fly and land upside down." data-detail="360° flips · Inverted flight" class="tile">
       <button class="enlarge" aria-label="Watch Flip & Invert">
-        <span class="type">3D animation</span>
-        <span class="circle"><svg class="icon expand" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-6 6M10 20H4v-6m0 6 6-6"/></svg></span>
-        <span class="tileText"><strong>Flip & Invert</strong>Flip in midair or land upside down.</span>
+        <span class="tileMedia">
+          <video playsinline muted loop preload="none" data-still="./v17/flip.webp" data-file="./v17/flip.mp4" aria-hidden="true"></video>
+          <span class="type">03</span>
+          <span class="circle"><svg class="icon expand" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-6 6M10 20H4v-6m0 6 6-6"/></svg></span>
+        </span>
+        <span class="tileText"><strong>Flip & Invert</strong>Perform 360° flips, fly upside down, and land upside down.</span>
       </button>
-     </article><article data-info="If Hop-1 tips over, press and hold Start/Land/Recover. It lifts off upside down, flips upright and starts hopping again." data-detail="3D animation" class="tile">
-      <video playsinline muted loop preload="none" data-still="./v15/recovery.webp" data-file="./v15/recovery.mp4" aria-hidden="true"></video>
+     </article><article data-feature="recovery" data-info="If Hop-1 tips over, press and hold Start/Land/Recover. It lifts off upside down, flips upright and starts hopping again." data-detail="3D animation" class="tile">
       <button class="enlarge" aria-label="Watch Self-Recovery">
-        <span class="type">3D animation</span>
-        <span class="circle"><svg class="icon expand" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-6 6M10 20H4v-6m0 6 6-6"/></svg></span>
+        <span class="tileMedia">
+          <video playsinline muted loop preload="none" data-still="./v15/recovery.webp" data-file="./v15/recovery.mp4" aria-hidden="true"></video>
+          <span class="type">3D animation</span>
+          <span class="circle"><svg class="icon expand" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-6 6M10 20H4v-6m0 6 6-6"/></svg></span>
+        </span>
         <span class="tileText"><strong>Self-Recovery</strong>Get Hop-1 upright with the remote.</span>
       </button>
-     </article><article data-info="Use the threaded mount to attach a compatible action camera or 360° camera. Camera not included." data-detail="Up to 500 g payload" class="tile">
-      <video playsinline muted loop preload="none" data-still="./v15/payload.webp" data-file="./v15/payload.mp4" aria-hidden="true"></video>
+     </article><article data-feature="payload" data-info="Use the threaded mount for gear like this 360° camera (sold separately)." data-detail="Up to 500 g in hopping mode" class="tile">
       <button class="enlarge" aria-label="Watch Payload">
-        <span class="type">05</span>
-        <span class="circle"><svg class="icon expand" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-6 6M10 20H4v-6m0 6 6-6"/></svg></span>
-        <span class="tileText"><strong>Payload</strong>Capture each hop with your own camera.</span>
+        <span class="tileMedia">
+          <video playsinline muted loop preload="none" data-still="./v17/payload.webp" data-file="./v17/payload.mp4" aria-hidden="true"></video>
+          <span class="type">05</span>
+          <span class="circle"><svg class="icon expand" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-6 6M10 20H4v-6m0 6 6-6"/></svg></span>
+        </span>
+        <span class="tileText"><strong>Payload</strong>Carry up to 500 g of gear in hopping mode. You decide what goes on top.</span>
       </button>
-     </article><article data-info="Dress up Hop-1 as a character of your own. Keep the rotors clear and stay within the payload limit." data-detail="Carbon fiber and polycarbonate frame" class="tile">
-      <video playsinline muted loop preload="none" data-still="./v15/customize.webp" data-file="./v15/customize.mp4" aria-hidden="true"></video>
+     </article><article data-feature="customize" data-info="Dress up Hop-1 as a character of your own. Keep the rotors clear and stay within the payload limit." data-detail="Halloween ghost costume" class="tile">
       <button class="enlarge" aria-label="Watch Customize">
-        <span class="type">06</span>
-        <span class="circle"><svg class="icon expand" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-6 6M10 20H4v-6m0 6 6-6"/></svg></span>
+        <span class="tileMedia">
+          <video playsinline muted loop preload="none" data-still="./v17/customize.webp" data-file="./v17/customize.mp4" aria-hidden="true"></video>
+          <span class="type">06</span>
+          <span class="circle"><svg class="icon expand" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-6 6M10 20H4v-6m0 6 6-6"/></svg></span>
+        </span>
         <span class="tileText"><strong>Customize</strong>Give your Hop-1 a new look.</span>
       </button>
      </article>
@@ -174,31 +190,24 @@
     <summary>Batteries &amp; runtime <svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary>
     <div class="battery">
       <div class="packDemo">
-        <button class="packArt" type="button" aria-label="Lift the battery pack" aria-describedby="packNote">
-          <span class="packScene" aria-hidden="true">
-            <img loading="lazy" width="2160" height="1216" src="./field/widepack.webp" draggable="false" alt="">
-            <span class="socket"></span>
-            <span class="cartridge">
-              <span class="packBody"></span>
-              <img class="packTop" loading="lazy" width="2160" height="1216" src="./field/widepack.webp" draggable="false" alt="">
-              <span class="packTag">Battery pack</span>
-            </span>
-          </span>
+        <button class="packArt" type="button" aria-label="Remove the battery" aria-describedby="packNote">
+          <video muted playsinline preload="none" width="1200" height="960" data-file="./v17/battery.mp4" data-still="./v17/battery.webp" data-removed="./v17/battery-out.webp" aria-hidden="true"></video>
         </button>
         <div class="packControl">
-          <input id="lift" type="range" min="0" max="100" value="0" aria-label="Battery lift illustration" aria-describedby="packNote">
+          <input id="lift" type="range" min="0" max="100" step="2" value="0" aria-label="Battery removal" aria-describedby="packNote">
           <span class="grip"><svg class="icon slide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M8 7l-5 5 5 5m8-10 5 5-5 5"/></svg></span>
         </div>
-        <label id="packNote" for="lift">Slide to reveal the battery</label>
+        <label id="packNote" for="lift">Slide to remove the battery</label>
       </div>
       <div><h3>Swap batteries. Keep going.</h3>
-      <p>Swap the battery on top of Hop-1 for a fresh pack. Both the 600&nbsp;mAh and 1200&nbsp;mAh batteries recharge via USB-C.</p>
+      <p>Squeeze both side tabs and lift the battery straight up. Slide a fresh pack down into the slot until it locks in place.</p>
+      <p>Both the 600&nbsp;mAh and 1200&nbsp;mAh batteries recharge via USB-C.</p>
       <p>With the 1200&nbsp;mAh pack, hop for up to <strong>60 minutes</strong> or fly for up to <strong>10 minutes</strong>.</p></div>
     </div>
   </details>
   <details id="specs">
     <summary>Full specifications <svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary>
-    <dl><div><dt>Motion</dt><dd>Elastic telescopic leg and four ducted rotors</dd></div><div><dt>Dimensions</dt><dd>182 × 182 × 377 mm (L × W × H)</dd></div><div><dt>Weight</dt><dd>250 g with the 600 mAh battery or 300 g with the 1200 mAh battery</dd></div><div><dt>Maximum hop height</dt><dd>2 m</dd></div><div><dt>Maximum speed</dt><dd>5 m/s</dd></div><div><dt>Runtime</dt><dd>Up to 60 min of hopping or 10 min of flight with the 1200 mAh battery</dd></div><div><dt>Batteries</dt><dd>600 mAh and 1200 mAh, removable and rechargeable via USB-C</dd></div><div><dt>Maximum payload</dt><dd>500 g</dd></div><div><dt>Camera</dt><dd>Mounting thread for an external camera. No built-in camera.</dd></div><div><dt>Controls</dt><dd>Remote with a separate power switch and four buttons, including emergency stop</dd></div><div><dt>Status indicator</dt><dd>Color-coded light ring on top of Hop-1</dd></div><div><dt>Propellers</dt><dd>2.5 inches</dd></div><div><dt>Materials</dt><dd>Carbon fiber and polycarbonate</dd></div><div><dt>Color</dt><dd>Silver and black</dd></div><div><dt>Intended use</dt><dd>Outdoors, ages 14+</dd></div><div><dt>In the box</dt><dd>Hop-1, one 600 mAh battery, one 1200 mAh battery, remote, four spare propeller guards, four spare propellers, USB-C cable, rubber bands and a small screwdriver.<small>Camera not included. Final kit contents may change.</small></dd></div></dl>
+    <dl><div><dt>Motion</dt><dd>Elastic telescopic leg and four ducted rotors</dd></div><div><dt>Dimensions</dt><dd>182 × 182 × 377 mm (L × W × H)</dd></div><div><dt>Weight</dt><dd>250 g with the 600 mAh battery or 300 g with the 1200 mAh battery</dd></div><div><dt>Maximum hop height</dt><dd>2 m</dd></div><div><dt>Maximum speed</dt><dd>5 m/s</dd></div><div><dt>Runtime</dt><dd>Up to 60 min of hopping or 10 min of flight with the 1200 mAh battery</dd></div><div><dt>Batteries</dt><dd>600 mAh and 1200 mAh, removable and rechargeable via USB-C</dd></div><div><dt>Maximum payload</dt><dd>500 g (hopping mode)</dd></div><div><dt>Camera</dt><dd>Mounting thread for an external camera. No built-in camera.</dd></div><div><dt>Controls</dt><dd>Remote with a separate power switch and four buttons, including emergency stop</dd></div><div><dt>Status indicator</dt><dd>Color-coded light ring on top of Hop-1</dd></div><div><dt>Propellers</dt><dd>2.5 inches</dd></div><div><dt>Materials</dt><dd>Carbon fiber + Fiber-reinforced polymer</dd></div><div><dt>Color</dt><dd>Silver and black</dd></div><div><dt>Intended use</dt><dd>Outdoors, ages 14+</dd></div><div><dt>In the box</dt><dd>Hop-1, one 600 mAh battery, one 1200 mAh battery, remote, four spare propeller guards, four spare propellers, USB-C cable, rubber bands and a small screwdriver.<small>Camera not included. Final kit contents may change.</small></dd></div></dl>
   </details>
  </div>
 </section>
@@ -206,46 +215,48 @@
   <img class="backdrop" src="./flight/03.webp" loading="lazy" alt="Hop-1 hovering over a sunset coastline">
   <div class="wrap">
     <h2>Reserve your <br>Hop-1<span>.</span></h2>
-    <p>A fully refundable <b>$20 deposit</b> reserves founder access ahead of our Kickstarter launch.</p>
-    <ul>
-      <li><svg class="icon cube" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2.5 7v10l9.5 5 9.5-5V7zM2.5 7l9.5 5 9.5-5M12 12v10"/></svg><b>$499</b> Standard Kit founder price</li>
-      <li><svg class="icon tag" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h9l10 10-9 9L3 12z M8 7a1 1 0 1 0 .1 0"/></svg><b>$80 off</b> any bundle</li>
-      <li><svg class="icon gift" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9h20v4H2zM4 13v8h16v-8M12 9v12m0-12c-11 0-7-13 0 0 7-13 11 0 0 0Z"/></svg><span><b>CES-exclusive gift</b><small>Eligibility and pickup details pending.</small></span></li>
-    </ul>
-    <button class="cta" data-reserve>Reserve for $20 <svg class="icon ne" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></button>
+    <p>Lock in the <b>$499</b> Standard Kit price with a refundable <b>$20&nbsp;deposit</b>.</p>
+    <div class="reserveActions">
+      <a class="cta" href="https://hopto-deposit.netlify.app/" target="_top">Reserve for $20 <svg class="icon ne" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <button class="perksLink" type="button" aria-haspopup="dialog" aria-controls="perks">
+        <svg class="icon gift" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9h20v4H2zM4 13v8h16v-8M12 9v12m0-12c-11 0-7-13 0 0 7-13 11 0 0 0Z"/></svg> Savings &amp; CES gift
+      </button>
+    </div>
   </div>
 </section>
 <section id="faq" class="wrap">
   <div><div class="kicker">Before you reserve</div><h2>FAQ<span>.</span></h2></div>
-  <div><details name="faq"><summary>What does the $20 deposit cover?<svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>The deposit reserves access to founder pricing. The Standard Kit founder price is $499. We haven’t confirmed whether the $20 will count toward your purchase.</p></details><details name="faq"><summary>Is the $20 deposit refundable?<svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>Yes, the deposit is fully refundable. We’re finalizing the refund period and request process.</p></details><details name="faq"><summary>Can I get $80 off the $499 Standard Kit?<svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>The $80 discount applies to any bundle. We haven’t confirmed whether you can combine it with the Standard Kit founder price.</p></details><details name="faq"><summary>Who can claim the CES gift?<svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>The commemorative gift is exclusive to CES. Eligibility and pickup details haven’t been announced yet.</p></details><details name="faq"><summary>When will Hop-1 launch and ship?<svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>We plan to launch on Kickstarter in February 2027. Shipping dates haven’t been announced yet.</p></details></div>
+  <div><details name="faq"><summary>What does the $20 deposit cover?<svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>The deposit reserves access to founder pricing. The Standard Kit founder price is $499. We haven’t confirmed whether the $20 will count toward your purchase.</p></details><details name="faq"><summary>Is the $20 deposit refundable?<svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>Yes. To receive a full refund of your $20 deposit, you must request it before the Kickstarter campaign ends. We’ll process all refunds together after the campaign closes.</p></details><details name="faq"><summary>Can I get another $80 off the $499 Standard Kit?<svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>No. A $20 deposit saves you $80 off the regular Kickstarter price of any kit. For the Standard Kit, that brings the price from $579 to $499. You can also apply your survey discount or any other discount you previously received.</p></details><details name="faq"><summary>Who can claim the CES gift?<svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>Anyone who has paid the $20 deposit can claim the limited-edition carbon fiber pendant at our CES booth. Show your reservation confirmation to pick it up. If we run out at the booth, we’ll ship it with your Hop-1 order.</p></details><details name="faq"><summary>When will Hop-1 launch and ship?<svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>We plan to launch Hop-1 on Kickstarter in February or March 2027. We haven’t confirmed a shipping date yet.</p></details></div>
 </section>
 </main>
-<footer><a class="brand" href="#hero" aria-label="HopTo home"><img src="./media/symbol.png" width="36" height="35" alt="">HopTo</a><span>Outdoor use · Ages 14+ · Follow local RC and drone regulations.</span><a href="#hero" aria-label="Back to top" class="circle"><svg class="icon up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a></footer>
-<aside hidden class="dock"><div><b>$499</b>Founder price</div><button class="cta" data-reserve>Reserve for $20 <svg class="icon ne" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></button></aside>
-<dialog id="film" aria-labelledby="movieTitle"><button class="circle dismiss" aria-label="Close" type="button"><svg class="icon close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button><video controls muted playsinline loop></video>
- <div class="filmText"><h3 id="movieTitle"></h3><p></p><small></small></div>
+<footer><a class="brand" href="#hero" aria-label="HopTo home"><img src="./v17/hopto.png" width="1387" height="340" alt="HopTo"></a><span>Outdoor use · Ages 14+ · Follow local RC and drone regulations.</span><a href="#hero" aria-label="Back to top" class="circle"><svg class="icon up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a></footer>
+<aside hidden class="dock"><div><b>$499</b>Founder price</div><a class="cta" href="https://hopto-deposit.netlify.app/" target="_top">Reserve for $20 <svg class="icon ne" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></aside>
+<dialog id="perks" aria-labelledby="perksTitle"><button class="circle dismiss" aria-label="Close" type="button"><svg class="icon close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+  <h3 id="perksTitle">Founder benefits<span>.</span></h3>
+  <dl>
+    <div>
+      <dt><svg class="icon tag" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h9l10 10-9 9L3 12z M8 7a1 1 0 1 0 .1 0"/></svg>$80 off any kit</dt>
+      <dd>This discount brings the Standard Kit’s Kickstarter price down from $579 to $499.</dd>
+    </div>
+    <div>
+      <dt><svg class="icon gift" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9h20v4H2zM4 13v8h16v-8M12 9v12m0-12c-11 0-7-13 0 0 7-13 11 0 0 0Z"/></svg>CES-exclusive gift</dt>
+      <dd>Show your reservation confirmation at our CES booth to collect your carbon fiber pendant.</dd>
+    </div>
+    <div>
+      <dt><svg class="icon refund" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10a8.5 8.5 0 1 1 .7 6M4 4v6h6"/></svg>Refundable $20 deposit</dt>
+      <dd>Request a full refund before the Kickstarter campaign ends. We’ll process it afterward.</dd>
+    </div>
+  </dl>
+  <a class="cta" href="https://hopto-deposit.netlify.app/" target="_top">Reserve for $20 <svg class="icon ne" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
 </dialog>
-<dialog id="checkout" aria-labelledby="bookTitle"><button class="circle dismiss" aria-label="Close" type="button"><svg class="icon close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
-  <div class="kicker">Reservation preview</div>
-  <h3 id="bookTitle">Reserve your Hop-1</h3>
-  <p class="warning">Demo only. No email is saved or sent. No payment will be taken.</p>
-  <form method="dialog" autocomplete="off">
-    <div data-step="1">
-      <label for="email">Email address</label>
-      <input id="email" type="email" required autocomplete="off" placeholder="you@example.com" maxlength="254">
-      <button class="cta" type="submit">Review reservation <svg class="icon arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
-    </div>
-    <div data-step="2" hidden>
-      <div class="line"><span>Contact</span><b id="contact"></b></div>
-      <div class="line"><span>Standard Kit founder price</span><b>$499</b></div>
-      <div class="line"><span>Refundable deposit</span><b>$20</b></div>
-      <button class="cta" type="submit">Simulate $20 deposit <svg class="icon arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
-      <button type="button" class="edit">Edit email</button>
-    </div>
-    <div data-step="3" hidden>
-      <p>You’ve finished the preview. No reservation was made.</p>
-      <button class="cta" type="submit">Done <svg class="icon check" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg></button>
-    </div>
-  </form>
+<dialog id="film" aria-labelledby="movieTitle"><button class="circle dismiss" aria-label="Close" type="button"><svg class="icon close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button><video controls muted playsinline loop></video>
+ <div class="filmText">
+   <h3 id="movieTitle"></h3>
+   <div class="angles" hidden role="group" aria-label="Camera view">
+     <button type="button" aria-pressed="true" data-file="./v17/payload.mp4" data-still="./v17/payload.webp">External view</button>
+     <button type="button" aria-pressed="false" data-file="./v17/pov.mp4" data-still="./v17/pov.webp">X6 view</button>
+   </div>
+   <p></p><small></small>
+ </div>
 </dialog>
 </body></html>
